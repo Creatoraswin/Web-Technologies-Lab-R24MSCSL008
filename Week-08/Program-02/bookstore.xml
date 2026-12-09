@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bookstore xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="bookstore.xsd"><book><name>Learning HTML</name><genre>Education</genre><author>Sample Author</author><published>2026-01-10</published><price>399.00</price></book><book><name>Learning Java</name><genre>Technology</genre><author>Demo Author</author><published>2025-05-20</published><price>499.00</price></book></bookstore>

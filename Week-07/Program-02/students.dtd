@@ -1,0 +1,14 @@
+<!ELEMENT students (student+)>
+<!ELEMENT student (name,contact,subjects,notes?,extra?)>
+<!ATTLIST student id ID #REQUIRED mentor IDREF #IMPLIED branch (CSE|IT|DS) "CSE" tags NMTOKENS #IMPLIED campus CDATA #FIXED "MVGR">
+<!ELEMENT name (#PCDATA)>
+<!ELEMENT contact (email|phone)>
+<!ELEMENT email (#PCDATA)>
+<!ELEMENT phone (#PCDATA)>
+<!ELEMENT subjects (subject+)>
+<!ELEMENT subject EMPTY>
+<!ATTLIST subject code NMTOKEN #REQUIRED>
+<!ELEMENT notes (#PCDATA|emphasis)*>
+<!ELEMENT emphasis (#PCDATA)>
+<!ELEMENT extra ANY>
+<!ELEMENT activity (#PCDATA)>

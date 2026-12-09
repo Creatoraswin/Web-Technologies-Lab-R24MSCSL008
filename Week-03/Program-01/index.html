@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Details Form</title>
+
+</head>
+<body>
+<h1>Personal details</h1>
+<form method="post" enctype="multipart/form-data" onsubmit="event.preventDefault(); document.getElementById('status').textContent='Form validated (demo only).';">
+<fieldset><legend>Personal information</legend>
+<p><label>Full name <input type="text" name="name" required minlength="3" maxlength="50" placeholder="Your name" autocomplete="name"></label></p>
+<p><label>Password <input type="password" name="password" minlength="6" required autocomplete="new-password"></label></p>
+<p><label>Email <input type="email" name="email" required></label></p>
+<p><label>Mobile <input type="tel" name="phone" pattern="[0-9]{10}" title="10 digits"></label></p>
+<p><label>Age <input type="number" name="age" min="18" max="100" step="1"></label></p>
+<p><label>Date of birth <input type="date" name="dob"></label></p>
+<p><label>Appointment <input type="datetime-local" name="appointment"></label></p>
+<p><label>Time <input type="time" name="time"></label> <label>Month <input type="month" name="month"></label> <label>Week <input type="week" name="week"></label></p>
+<p>Gender: <label><input type="radio" name="gender" value="male"> Male</label> <label><input type="radio" name="gender" value="female"> Female</label> <label><input type="radio" name="gender" value="other"> Other</label></p>
+<p><label><input type="checkbox" name="interest" value="coding"> Coding</label> <label><input type="checkbox" name="interest" value="reading"> Reading</label></p>
+<p><label>Website <input type="url" name="website"></label> <label>Search <input type="search" name="search"></label></p>
+<p><label>Favourite colour <input type="color" name="color" value="#336699"></label> <label>Skill level <input type="range" name="skill" min="0" max="10" value="5"></label></p>
+<p><label>Photo <input type="file" name="photo" accept="image/*"></label></p>
+<p><label>Branch <select name="branch"><option>CSE</option><option>IT</option><option>DS</option></select></label></p>
+<p><label>Address <textarea name="address" rows="3" cols="30"></textarea></label></p>
+<input type="hidden" name="formId" value="lab-demo">
+<p><label>Course <input type="text" value="WT Lab" readonly></label> <label>Disabled example <input type="text" value="Not editable" disabled></label></p>
+<input type="button" value="Help" onclick="alert('Enter sample data only.')">
+<input type="submit" value="Submit"> <input type="reset" value="Reset">
+<input type="image" src="submit.svg" alt="Submit form" width="90" height="30">
+</fieldset></form><p id="status" role="status"></p>
+</body>
+</html>

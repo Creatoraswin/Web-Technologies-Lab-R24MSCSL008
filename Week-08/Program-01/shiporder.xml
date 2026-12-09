@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<shiporder xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="shiporder.xsd" OrderID="ORD001"><orderperson>Sample Customer</orderperson><shipto><colony>Example Colony</colony><city>Vizianagaram</city><pin>535001</pin></shipto><item><description>Notebook</description><quantity>2</quantity><cost>80.00</cost></item><item><quantity>1</quantity><cost>150.00</cost></item></shiporder>

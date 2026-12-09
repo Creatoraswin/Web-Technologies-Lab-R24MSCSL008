@@ -1,0 +1,13 @@
+*.class
+*.war
+target/
+.idea/
+.vscode/
+*.iml
+.env
+.env.*
+!.env.example
+*.p12
+*.jks
+.DS_Store
+Thumbs.db

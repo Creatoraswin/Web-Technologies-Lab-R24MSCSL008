@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE students SYSTEM "students.dtd">
+<students><student id="S01" branch="CSE" tags="lab web"><name>Sample Student</name><contact><email>student@example.com</email></contact><subjects><subject code="WT"/><subject code="JAVA"/></subjects><notes>Studies <emphasis>web technologies</emphasis>.</notes><extra><activity>Reading</activity></extra></student>
+<student id="S02" mentor="S01"><name>Demo Student</name><contact><phone>9000000000</phone></contact><subjects><subject code="WT"/></subjects><notes>New student</notes><extra/></student></students>
