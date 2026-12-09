@@ -1,14 +1,65 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Inline CSS</title>
-
-</head>
-<body>
-<h1 style="color:navy">Inline CSS</h1>
-<section style="background-color:#e8f1ff; background-image:linear-gradient(120deg,#e8f1ff,#fff); padding:24px;">
-<a href="https://example.com" style="color:#17468c; text-decoration:none; font-weight:bold; background-color:#fff; padding:8px;">Example link</a></section>
-</body>
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Inline CSS
+  </title>
+ </head>
+ <body style="margin:0;background:#eef3f8;font:16px/1.65 Arial;color:#132c46">
+  <div class="lab-shell" style="max-width:1000px;margin:32px auto;padding:0 24px">
+   <div class="lab-banner" style="background:#132c46;color:white;padding:24px;border-radius:12px 12px 0 0">
+    <strong>
+     WEB TECHNOLOGIES LAB
+    </strong>
+    <span style="float:right;color:#b9d8f4">
+     Week 04 / Program 01
+    </span>
+   </div>
+   <main class="lab-content" style="background:white;padding:30px;border:1px solid #d5e0ea;border-radius:0 0 12px 12px">
+    <h1>
+     Inline CSS — Link and background styling
+    </h1>
+    <p>
+     Compare anchor styles, background color, gradients, repeat and position.
+    </p>
+    <section class="panel" style="border:1px solid #d5e0ea;border-radius:10px;padding:20px;margin:16px 0">
+     <h2>
+      Course resources
+     </h2>
+     <p>
+      <a class="resource" href="https://example.com" style="color:#17468c;text-decoration:none;font-weight:bold;background-color:#e7f0fa;padding:8px 14px;border-radius:6px">
+       Course website
+      </a>
+      <a class="resource" href="#example" style="color:#17468c;text-decoration:none;font-weight:bold;background-color:#e7f0fa;padding:8px 14px;border-radius:6px">
+       Jump to example
+      </a>
+     </p>
+     <p>
+      Anchor properties: color, text-decoration, font-weight and background-color.
+     </p>
+    </section>
+    <section class="background-demo" id="example" style="background-color:#d9ebff;background-image:linear-gradient(120deg,#d9ebff,#fff);background-repeat:no-repeat;background-position:center;background-size:cover;padding:28px;border:1px solid #a8c9ea;border-radius:10px">
+     <h2>
+      Background demonstration
+     </h2>
+     <p>
+      Color, gradient image, position, repeat and size properties work together.
+     </p>
+    </section>
+    <section class="panel" style="border:1px solid #d5e0ea;border-radius:10px;padding:20px;margin:16px 0">
+     <h2>
+      Learning check
+     </h2>
+     <p>
+      Change the anchor color and the background gradient. Observe the effect.
+     </p>
+    </section>
+   </main>
+   <footer class="lab-footer" style="text-align:center;color:#526579;padding:18px">
+    R24MSCSL008 • Learn • Implement • Verify
+   </footer>
+  </div>
+ </body>
 </html>

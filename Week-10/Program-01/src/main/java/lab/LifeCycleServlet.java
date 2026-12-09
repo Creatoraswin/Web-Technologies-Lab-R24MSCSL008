@@ -10,7 +10,7 @@ public class LifeCycleServlet implements Servlet {
     public ServletConfig getServletConfig() { return config; }
     public void service(ServletRequest request, ServletResponse response) throws IOException {
         config.getServletContext().log("service() called");
-        response.setContentType("text/plain;charset=UTF-8"); response.getWriter().println("Servlet service() called");
+        response.setContentType("text/html;charset=UTF-8"); LabPage.render(response, "Servlet life cycle", "<p class='result'>Servlet service() called</p><h2>Life cycle stages</h2><ol><li>init() — called at deployment</li><li>service() — called for each request</li><li>destroy() — called at undeployment</li></ol><p>Inspect the Tomcat logs for the actual method calls.</p><a class='action' href='life'>Send another request</a>");
     }
     public String getServletInfo() { return "Life cycle demonstration"; }
     public void destroy() { config.getServletContext().log("destroy() called"); }

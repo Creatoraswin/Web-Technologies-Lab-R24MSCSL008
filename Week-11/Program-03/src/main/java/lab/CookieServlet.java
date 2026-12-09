@@ -12,6 +12,6 @@ public class CookieServlet extends HttpServlet {
             try { count = Math.max(0, Math.min(999999, Integer.parseInt(c.getValue()))); } catch (NumberFormatException ignored) { count = 0; }
         }
         Cookie cookie = new Cookie("labVisits", String.valueOf(count + 1)); cookie.setPath(request.getContextPath()); cookie.setHttpOnly(true); cookie.setSecure(request.isSecure()); cookie.setAttribute("SameSite", "Lax"); cookie.setMaxAge(600); response.addCookie(cookie);
-        response.setContentType("text/html;charset=UTF-8"); response.setHeader("Cache-Control", "no-store"); response.getWriter().println("<h1>Cookie visits: " + (count + 1) + "</h1><a href='cookies'>Refresh</a>");
+        response.setContentType("text/html;charset=UTF-8"); response.setHeader("Cache-Control", "no-store"); LabPage.render(response, "Cookie visit tracker", "<p class='result'>Cookie visits: " + (count + 1) + "</p><p>Cookie name: labVisits • Max age: 600 seconds • HttpOnly</p><a class='action' href='cookies'>Refresh</a>");
     }
 }

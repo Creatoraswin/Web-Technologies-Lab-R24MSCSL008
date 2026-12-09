@@ -1,35 +1,197 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Personal Details Form</title>
-
-</head>
-<body>
-<h1>Personal details</h1>
-<form method="post" enctype="multipart/form-data" onsubmit="event.preventDefault(); document.getElementById('status').textContent='Form validated (demo only).';">
-<fieldset><legend>Personal information</legend>
-<p><label>Full name <input type="text" name="name" required minlength="3" maxlength="50" placeholder="Your name" autocomplete="name"></label></p>
-<p><label>Password <input type="password" name="password" minlength="6" required autocomplete="new-password"></label></p>
-<p><label>Email <input type="email" name="email" required></label></p>
-<p><label>Mobile <input type="tel" name="phone" pattern="[0-9]{10}" title="10 digits"></label></p>
-<p><label>Age <input type="number" name="age" min="18" max="100" step="1"></label></p>
-<p><label>Date of birth <input type="date" name="dob"></label></p>
-<p><label>Appointment <input type="datetime-local" name="appointment"></label></p>
-<p><label>Time <input type="time" name="time"></label> <label>Month <input type="month" name="month"></label> <label>Week <input type="week" name="week"></label></p>
-<p>Gender: <label><input type="radio" name="gender" value="male"> Male</label> <label><input type="radio" name="gender" value="female"> Female</label> <label><input type="radio" name="gender" value="other"> Other</label></p>
-<p><label><input type="checkbox" name="interest" value="coding"> Coding</label> <label><input type="checkbox" name="interest" value="reading"> Reading</label></p>
-<p><label>Website <input type="url" name="website"></label> <label>Search <input type="search" name="search"></label></p>
-<p><label>Favourite colour <input type="color" name="color" value="#336699"></label> <label>Skill level <input type="range" name="skill" min="0" max="10" value="5"></label></p>
-<p><label>Photo <input type="file" name="photo" accept="image/*"></label></p>
-<p><label>Branch <select name="branch"><option>CSE</option><option>IT</option><option>DS</option></select></label></p>
-<p><label>Address <textarea name="address" rows="3" cols="30"></textarea></label></p>
-<input type="hidden" name="formId" value="lab-demo">
-<p><label>Course <input type="text" value="WT Lab" readonly></label> <label>Disabled example <input type="text" value="Not editable" disabled></label></p>
-<input type="button" value="Help" onclick="alert('Enter sample data only.')">
-<input type="submit" value="Submit"> <input type="reset" value="Reset">
-<input type="image" src="submit.svg" alt="Submit form" width="90" height="30">
-</fieldset></form><p id="status" role="status"></p>
-</body>
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Personal Details Form
+  </title>
+  <link href="lab.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <div class="lab-shell">
+   <div class="lab-banner">
+    <strong>
+     WEB TECHNOLOGIES LAB
+    </strong>
+    <span>
+     Week 03 / Program 01
+    </span>
+   </div>
+   <main class="lab-content">
+    <h1>
+     Student personal details
+    </h1>
+    <p class="hint">
+     Practice HTML input types and native validation. Use fictional data only.
+    </p>
+    <form enctype="multipart/form-data" method="post" onsubmit="event.preventDefault(); document.getElementById('status').textContent='Form validated (demo only).';">
+     <fieldset>
+      <legend>
+       01 / Personal information
+      </legend>
+      <p>
+       <label>
+        Full name
+        <input autocomplete="name" maxlength="50" minlength="3" name="name" placeholder="Your name" required="" type="text"/>
+       </label>
+      </p>
+      <p>
+       <label>
+        Password
+        <input autocomplete="new-password" minlength="6" name="password" required="" type="password"/>
+       </label>
+      </p>
+      <p>
+       <label>
+        Email
+        <input name="email" required="" type="email"/>
+       </label>
+      </p>
+      <p>
+       <label>
+        Mobile
+        <input name="phone" pattern="[0-9]{10}" title="10 digits" type="tel"/>
+       </label>
+      </p>
+      <p>
+       <label>
+        Age
+        <input max="100" min="18" name="age" step="1" type="number"/>
+       </label>
+      </p>
+      <p>
+       <label>
+        Date of birth
+        <input name="dob" type="date"/>
+       </label>
+      </p>
+     </fieldset>
+     <fieldset>
+      <legend>
+       02 / Scheduling and preferences
+      </legend>
+      <p>
+       <label>
+        Appointment
+        <input name="appointment" type="datetime-local"/>
+       </label>
+      </p>
+      <p>
+       <label>
+        Time
+        <input name="time" type="time"/>
+       </label>
+       <label>
+        Month
+        <input name="month" type="month"/>
+       </label>
+       <label>
+        Week
+        <input name="week" type="week"/>
+       </label>
+      </p>
+      <p>
+       Gender:
+       <label>
+        <input name="gender" type="radio" value="male"/>
+        Male
+       </label>
+       <label>
+        <input name="gender" type="radio" value="female"/>
+        Female
+       </label>
+       <label>
+        <input name="gender" type="radio" value="other"/>
+        Other
+       </label>
+      </p>
+      <p>
+       <label>
+        <input name="interest" type="checkbox" value="coding"/>
+        Coding
+       </label>
+       <label>
+        <input name="interest" type="checkbox" value="reading"/>
+        Reading
+       </label>
+      </p>
+      <p>
+       <label>
+        Website
+        <input name="website" type="url"/>
+       </label>
+       <label>
+        Search
+        <input name="search" type="search"/>
+       </label>
+      </p>
+      <p>
+       <label>
+        Favourite colour
+        <input name="color" type="color" value="#336699"/>
+       </label>
+       <label>
+        Skill level
+        <input max="10" min="0" name="skill" type="range" value="5"/>
+       </label>
+      </p>
+     </fieldset>
+     <fieldset>
+      <legend>
+       03 / Academic details and attachments
+      </legend>
+      <p>
+       <label>
+        Photo
+        <input accept="image/*" name="photo" type="file"/>
+       </label>
+      </p>
+      <p>
+       <label>
+        Branch
+        <select name="branch">
+         <option>
+          CSE
+         </option>
+         <option>
+          IT
+         </option>
+         <option>
+          DS
+         </option>
+        </select>
+       </label>
+      </p>
+      <p>
+       <label>
+        Address
+        <textarea cols="30" name="address" rows="3"></textarea>
+       </label>
+      </p>
+      <input name="formId" type="hidden" value="lab-demo"/>
+      <p>
+       <label>
+        Course
+        <input readonly="" type="text" value="WT Lab"/>
+       </label>
+       <label>
+        Disabled example
+        <input disabled="" type="text" value="Not editable"/>
+       </label>
+      </p>
+      <input onclick="alert('Enter sample data only.')" type="button" value="Help"/>
+      <input type="submit" value="Submit"/>
+      <input type="reset" value="Reset"/>
+      <input alt="Submit form" height="30" src="submit.svg" type="image" width="90"/>
+     </fieldset>
+    </form>
+    <p id="status" role="status">
+    </p>
+   </main>
+   <footer class="lab-footer">
+    R24MSCSL008 • Learn • Implement • Verify
+   </footer>
+  </div>
+ </body>
 </html>

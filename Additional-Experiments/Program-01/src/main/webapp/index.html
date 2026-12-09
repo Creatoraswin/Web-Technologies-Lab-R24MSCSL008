@@ -1,12 +1,69 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dynamic registration</title>
-
-</head>
-<body>
-<h1>Dynamic registration</h1><form method="post" action="register" id="registration"><p><label>Name <input name="name" required pattern="[A-Za-z ]{3,60}" maxlength="60"></label></p><p><label>Role <select name="role" id="role"><option value="student">Student</option><option value="faculty">Faculty</option></select></label></p><p id="studentField"><label>Roll number <input name="roll" id="roll" pattern="[A-Za-z0-9]{4,20}"></label></p><p id="facultyField"><label>Department <input name="department" id="department" pattern="[A-Za-z ]{2,50}"></label></p><button>Submit</button></form><script src="script.js"></script>
-</body>
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Dynamic registration
+  </title>
+  <link href="lab.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <div class="lab-shell">
+   <div class="lab-banner">
+    <strong>
+     WEB TECHNOLOGIES LAB
+    </strong>
+    <span>
+     Additional-Experiments / Program 01
+    </span>
+   </div>
+   <main class="lab-content">
+    <h1>
+     Dynamic registration
+    </h1>
+    <form action="register" id="registration" method="post">
+     <p>
+      <label>
+       Name
+       <input maxlength="60" name="name" pattern="[A-Za-z ]{3,60}" required=""/>
+      </label>
+     </p>
+     <p>
+      <label>
+       Role
+       <select id="role" name="role">
+        <option value="student">
+         Student
+        </option>
+        <option value="faculty">
+         Faculty
+        </option>
+       </select>
+      </label>
+     </p>
+     <p id="studentField">
+      <label>
+       Roll number
+       <input id="roll" name="roll" pattern="[A-Za-z0-9]{4,20}"/>
+      </label>
+     </p>
+     <p id="facultyField">
+      <label>
+       Department
+       <input id="department" name="department" pattern="[A-Za-z ]{2,50}"/>
+      </label>
+     </p>
+     <button>
+      Submit
+     </button>
+    </form>
+    <script src="script.js">
+    </script>
+   </main>
+   <footer class="lab-footer">
+    R24MSCSL008 • Learn • Implement • Verify
+   </footer>
+  </div>
+ </body>
 </html>

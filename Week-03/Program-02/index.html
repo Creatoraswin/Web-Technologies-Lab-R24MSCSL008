@@ -1,18 +1,110 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>HTML5 Blogging Tags</title>
-
-</head>
-<body>
-<header><h1>Technology Blog</h1><nav><a href="#post">Article</a> | <a href="#related">Related</a></nav></header>
-<main><article id="post"><header><h2>Learning HTML5</h2><p>Published <time datetime="2026-01-01">1 January 2026</time></p></header>
-<section><h3>Semantic elements</h3><p>Semantic HTML describes the <mark>meaning</mark> of content.</p></section>
-<figure><img src="diagram.svg" width="240" height="100" alt="HTML5 article layout"><figcaption>Figure: Article layout</figcaption></figure>
-<details><summary>Read more</summary><p>Use articles for self-contained content.</p></details>
-<footer>Written by Lab Student</footer></article><aside id="related"><h2>Related topics</h2><p>CSS and JavaScript</p></aside></main>
-<footer><p>Technology Blog — sample page</p></footer>
-</body>
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   HTML5 Blogging Tags
+  </title>
+  <link href="lab.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <div class="lab-shell">
+   <div class="lab-banner">
+    <strong>
+     WEB TECHNOLOGIES LAB
+    </strong>
+    <span>
+     Week 03 / Program 02
+    </span>
+   </div>
+   <main class="lab-content">
+    <header>
+     <h1>
+      Technology Blog
+     </h1>
+     <nav>
+      <a href="#post">
+       Article
+      </a>
+      |
+      <a href="#related">
+       Related
+      </a>
+     </nav>
+    </header>
+    <main>
+     <article id="post">
+      <header>
+       <h2>
+        Learning HTML5
+       </h2>
+       <p>
+        Published
+        <time datetime="2026-01-01">
+         1 January 2026
+        </time>
+       </p>
+      </header>
+      <section>
+       <h3>
+        Semantic elements
+       </h3>
+       <p>
+        Semantic HTML describes the
+        <mark>
+         meaning
+        </mark>
+        of content.
+       </p>
+       <p>
+        Header, nav, main, article, section, aside and footer describe different regions of a document. Screen readers can use these landmarks to navigate.
+       </p>
+      </section>
+      <figure>
+       <img alt="HTML5 article layout" height="100" src="diagram.svg" width="240"/>
+       <figcaption>
+        Figure: Article layout
+       </figcaption>
+      </figure>
+      <details>
+       <summary>
+        Read more
+       </summary>
+       <p>
+        Use articles for self-contained content.
+       </p>
+      </details>
+      <footer>
+       Written by Lab Student
+      </footer>
+     </article>
+     <aside id="related">
+      <h2>
+       Related topics
+      </h2>
+      <ul>
+       <li>
+        CSS layouts
+       </li>
+       <li>
+        JavaScript events
+       </li>
+       <li>
+        Accessible web design
+       </li>
+      </ul>
+     </aside>
+    </main>
+    <footer>
+     <p>
+      Technology Blog — sample page
+     </p>
+    </footer>
+   </main>
+   <footer class="lab-footer">
+    R24MSCSL008 • Learn • Implement • Verify
+   </footer>
+  </div>
+ </body>
 </html>

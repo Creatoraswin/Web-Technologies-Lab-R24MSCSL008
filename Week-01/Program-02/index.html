@@ -1,15 +1,65 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>HTML Marquee Tag</title>
-
-</head>
-<body>
-<h1>Marquee demonstration</h1>
-<marquee direction="left" scrollamount="4">Welcome to Web Technologies Lab</marquee>
-<marquee direction="right" behavior="alternate" scrollamount="3">Moving text</marquee>
-<marquee direction="up" height="60">Vertical scrolling text</marquee>
-</body>
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   HTML Marquee Tag
+  </title>
+  <link href="lab.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <div class="lab-shell">
+   <div class="lab-banner">
+    <strong>
+     WEB TECHNOLOGIES LAB
+    </strong>
+    <span>
+     Week 01 / Program 02
+    </span>
+   </div>
+   <main class="lab-content">
+    <h1>
+     Campus announcement board
+    </h1>
+    <p class="hint">
+     Legacy marquee examples: direction, behavior, scrollamount and height.
+    </p>
+    <h2>
+     01 / Horizontal scrolling
+    </h2>
+    <marquee direction="left" scrollamount="4">
+     Welcome to Web Technologies Lab • HTML practice session
+    </marquee>
+    <h2>
+     02 / Alternating movement
+    </h2>
+    <marquee behavior="alternate" direction="right" scrollamount="3">
+     Registration opens Monday
+    </marquee>
+    <h2>
+     03 / Vertical scrolling
+    </h2>
+    <marquee direction="up" height="90" scrollamount="2">
+     Lab submissions
+     <br/>
+     Bring your record
+     <br/>
+     Practice all examples
+    </marquee>
+    <h2>
+     04 / Slide once
+    </h2>
+    <marquee behavior="slide" direction="left" scrollamount="8">
+     Session starts at 9:30 AM
+    </marquee>
+    <p class="hint">
+     The marquee element is obsolete; use CSS animations for new websites.
+    </p>
+   </main>
+   <footer class="lab-footer">
+    R24MSCSL008 • Learn • Implement • Verify
+   </footer>
+  </div>
+ </body>
 </html>

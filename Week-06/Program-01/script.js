@@ -9,6 +9,8 @@ document.getElementById('registration').addEventListener('submit', event => {
   if (!value('last').trim()) errors.push('Last name is required.');
   if (!value('address').trim()) errors.push('Address is required.');
   const list = document.getElementById('errors'); list.replaceChildren();
+  const trace = document.getElementById('trace'); trace.replaceChildren();
+  const summary = document.createElement('p'); summary.textContent = `${6-errors.length} of 6 validation rules passed.`; trace.append(summary);
   errors.forEach(message => { const li = document.createElement('li'); li.textContent = message; list.appendChild(li); });
   document.getElementById('result').textContent = errors.length ? '' : 'Registration validated (demo only).';
 });

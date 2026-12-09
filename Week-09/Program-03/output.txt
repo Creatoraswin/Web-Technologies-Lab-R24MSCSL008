@@ -1,0 +1,8 @@
+age : int
+  Getter: getAge, Setter: setAge
+name : String
+  Getter: getName, Setter: setName
+Method: getName
+Method: setAge
+Method: setName
+Method: getAge

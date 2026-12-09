@@ -1,13 +1,83 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Registration Form Validation</title>
-
-</head>
-<body>
-<h1>Registration validation</h1><form id="registration" novalidate>
-<p><label>First name <input id="first" autocomplete="given-name"></label></p><p><label>Last name <input id="last" autocomplete="family-name"></label></p><p><label>Password <input id="password" type="password" autocomplete="new-password"></label></p><p><label>Email <input id="email" type="email"></label></p><p><label>Mobile <input id="mobile" type="tel"></label></p><p><label>Address <textarea id="address"></textarea></label></p><button>Register</button></form><ul id="errors" role="alert"></ul><p id="result" role="status"></p><script src="script.js"></script>
-</body>
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Registration Form Validation
+  </title>
+  <link href="lab.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <div class="lab-shell">
+   <div class="lab-banner">
+    <strong>
+     WEB TECHNOLOGIES LAB
+    </strong>
+    <span>
+     Week 06 / Program 01
+    </span>
+   </div>
+   <main class="lab-content">
+    <h1>
+     Registration validation
+    </h1>
+    <p class="hint">
+     Enter sample data, run the program, and inspect the result below.
+    </p>
+    <form id="registration" novalidate="">
+     <p>
+      <label>
+       First name
+       <input autocomplete="given-name" id="first"/>
+      </label>
+     </p>
+     <p>
+      <label>
+       Last name
+       <input autocomplete="family-name" id="last"/>
+      </label>
+     </p>
+     <p>
+      <label>
+       Password
+       <input autocomplete="new-password" id="password" type="password"/>
+      </label>
+     </p>
+     <p>
+      <label>
+       Email
+       <input id="email" type="email"/>
+      </label>
+     </p>
+     <p>
+      <label>
+       Mobile
+       <input id="mobile" type="tel"/>
+      </label>
+     </p>
+     <p>
+      <label>
+       Address
+       <textarea id="address"></textarea>
+      </label>
+     </p>
+     <button>
+      Register
+     </button>
+    </form>
+    <ul id="errors" role="alert">
+    </ul>
+    <p id="result" role="status">
+    </p>
+    <div aria-live="polite" class="trace" id="trace">
+    </div>
+    <script src="script.js">
+    </script>
+   </main>
+   <footer class="lab-footer">
+    R24MSCSL008 • Learn • Implement • Verify
+   </footer>
+  </div>
+ </body>
 </html>

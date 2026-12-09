@@ -1,12 +1,46 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>JavaScript Pop-up Boxes</title>
-
-</head>
-<body>
-<h1>Pop-up boxes</h1><button onclick="showAlert()">Alert</button> <button onclick="showPrompt()">Prompt</button> <button onclick="showConfirm()">Confirm</button><p id="result" role="status"></p><script src="script.js"></script>
-</body>
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   JavaScript Pop-up Boxes
+  </title>
+  <link href="lab.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <div class="lab-shell">
+   <div class="lab-banner">
+    <strong>
+     WEB TECHNOLOGIES LAB
+    </strong>
+    <span>
+     Week 05 / Program 01
+    </span>
+   </div>
+   <main class="lab-content">
+    <h1>
+     Pop-up boxes
+    </h1>
+    <button onclick="showAlert()">
+     Alert
+    </button>
+    <button onclick="showPrompt()">
+     Prompt
+    </button>
+    <button onclick="showConfirm()">
+     Confirm
+    </button>
+    <p id="result" role="status">
+    </p>
+    <div aria-live="polite" class="trace" id="trace">
+    </div>
+    <script src="script.js">
+    </script>
+   </main>
+   <footer class="lab-footer">
+    R24MSCSL008 • Learn • Implement • Verify
+   </footer>
+  </div>
+ </body>
 </html>

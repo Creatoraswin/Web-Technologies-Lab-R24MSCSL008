@@ -1,20 +1,126 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CSS Selectors</title>
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   CSS Selectors
+  </title>
+  <link href="lab.css" rel="stylesheet"/>
   <style>
-* { box-sizing: border-box; } body { font-family: Arial,sans-serif; } h1,p { line-height:1.5; }
+   * { box-sizing: border-box; } body { font-family: Arial,sans-serif; } h1,p { line-height:1.5; }
 #main-title { font-size:28px; border-bottom:3px solid navy; }
 .card { border:2px solid #375d90; border-radius:8px; padding:16px; }
 .card p { font-style:italic; } .card > p { font-weight:bold; }
 .highlight { color:#17468c; border:1px dashed #17468c; }
 .card + p { border-left:4px solid green; padding-left:8px; }
 a[href^="https"] { font-size:18px; } a:hover { border-bottom:2px dotted red; }
-</style>
-</head>
-<body>
-<h1 id="main-title">CSS selectors</h1><section class="card"><p class="highlight">Class selector</p><p>Element and descendant selectors</p><div><p>Nested paragraph</p></div><a href="https://example.com">Attribute and pseudo-class selectors</a></section><p>Adjacent sibling selector</p>
-</body>
+
+.card {font-family:Georgia,serif;background:#f7fbff;} .card p {font-size:17px;} .card {border-width:3px;border-style:solid;border-color:#375d90;}
+  </style>
+ </head>
+ <body>
+  <div class="lab-shell">
+   <div class="lab-banner">
+    <strong>
+     WEB TECHNOLOGIES LAB
+    </strong>
+    <span>
+     Week 04 / Program 04
+    </span>
+   </div>
+   <main class="lab-content">
+    <h1 id="main-title">
+     CSS selector playground
+    </h1>
+    <p>
+     Observe how different selectors target elements and apply typography and borders.
+    </p>
+    <section class="card">
+     <h2>
+      Student profile card
+     </h2>
+     <p class="highlight">
+      Class selector: highlighted text
+     </p>
+     <p>
+      Child selector: direct paragraph
+     </p>
+     <div>
+      <p>
+       Descendant selector: nested paragraph
+      </p>
+     </div>
+     <a href="https://example.com">
+      Attribute selector + hover pseudo-class
+     </a>
+    </section>
+    <p>
+     Adjacent sibling selector: this paragraph follows the card.
+    </p>
+    <section class="panel">
+     <h2>
+      Selector reference
+     </h2>
+     <table>
+      <thead>
+       <tr>
+        <th>
+         Selector
+        </th>
+        <th>
+         Target
+        </th>
+       </tr>
+      </thead>
+      <tbody>
+       <tr>
+        <td>
+         *
+        </td>
+        <td>
+         All elements
+        </td>
+       </tr>
+       <tr>
+        <td>
+         #main-title
+        </td>
+        <td>
+         Unique ID
+        </td>
+       </tr>
+       <tr>
+        <td>
+         .card
+        </td>
+        <td>
+         Class
+        </td>
+       </tr>
+       <tr>
+        <td>
+         .card &gt; p
+        </td>
+        <td>
+         Direct child
+        </td>
+       </tr>
+       <tr>
+        <td>
+         a[href^="https"]
+        </td>
+        <td>
+         Attribute prefix
+        </td>
+       </tr>
+      </tbody>
+     </table>
+    </section>
+   </main>
+   <footer class="lab-footer">
+    R24MSCSL008 • Learn • Implement • Verify
+   </footer>
+  </div>
+ </body>
 </html>

@@ -15,7 +15,7 @@ public class BooksServlet extends HttpServlet {
              PreparedStatement statement = connection.prepareStatement("SELECT id,title,price FROM books ORDER BY id"); ResultSet rs = statement.executeQuery()) {
             while (rs.next()) rows.append("<tr><td>").append(rs.getInt("id")).append("</td><td>").append(escape(rs.getString("title"))).append("</td><td>").append(rs.getBigDecimal("price")).append("</td></tr>");
         } catch (SQLException e) { getServletContext().log("Database query failed", e); response.sendError(500,"Database connection or query failed"); return; }
-        response.getWriter().println("<h1>Books</h1><table border='1'><tr><th>ID</th><th>Title</th><th>Price</th></tr>" + rows + "</table>");
+        LabPage.render(response, "Book catalog from MySQL", "<p>Records retrieved with JDBC and a prepared statement.</p><table><thead><tr><th>ID</th><th>Title</th><th>Price (INR)</th></tr></thead><tbody>" + rows + "</tbody></table><a class='action' href='books'>Reload records</a>");
     }
     private static String escape(String s) {
         return s == null ? "" : s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace("\"", "&quot;").replace("'", "&#39;");

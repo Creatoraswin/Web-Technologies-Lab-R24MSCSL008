@@ -1,10 +1,10 @@
-# Web Technologies Lab
+# Web Technologies Lab — Enhanced Edition
 
 **Course code:** R24MSCSL008 · **Contact hours:** 42 (P) · **Credits:** 2
 
 A syllabus-aligned collection of questions and worked programming solutions for CSE, IT, CSIT, AIML, DS and ICB.
 
-[Setup and execution guide](SETUP.md) · [Validation report](VALIDATION.md)
+[Setup and execution guide](SETUP.md) · [Validation report](VALIDATION.md) · [Output gallery — all 38 programs](OUTPUTS.md)
 
 ## Week-wise navigation
 
@@ -104,6 +104,13 @@ A syllabus-aligned collection of questions and worked programming solutions for 
 
 - [Program 01 — Static Online Bookstore](Demonstration-Experiments/Program-01/README.md)
 - [Program 02 — MySQL Installation and Registration Table](Demonstration-Experiments/Program-02/README.md)
+
+## What is included in each experiment
+
+- Syllabus question, concept, step-by-step algorithm and source files.
+- Execution procedure, sample test cases, `output.png`, viva question and practice task.
+- Consistent responsive presentation for web exercises; inline/internal/external CSS remain distinct. The HTML-only bookstore demonstration remains HTML-only.
+- Output images are embedded in individual READMEs. Server-dependent previews are explicitly labeled expected output.
 
 ## How to use this repository
 

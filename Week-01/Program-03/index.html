@@ -1,15 +1,79 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Anchor and Image Tags</title>
-
-</head>
-<body>
-<h1>Links and images</h1>
-<p><a href="https://www.example.com/" target="_blank" rel="noopener noreferrer">Visit Example</a></p>
-<a href="#details"><img src="campus.svg" width="320" height="180" alt="Illustration of a college building"></a>
-<h2 id="details">Image details</h2><p>The image is stored locally.</p>
-</body>
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Anchor and Image Tags
+  </title>
+  <link href="lab.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <div class="lab-shell">
+   <div class="lab-banner">
+    <strong>
+     WEB TECHNOLOGIES LAB
+    </strong>
+    <span>
+     Week 01 / Program 03
+    </span>
+   </div>
+   <main class="lab-content">
+    <h1>
+     Explore the campus
+    </h1>
+    <p>
+     Learn how hyperlinks and local images work together.
+    </p>
+    <div class="grid">
+     <section class="panel">
+      <a href="#details">
+       <img alt="Illustration of a college building" height="180" src="campus.svg" width="320"/>
+      </a>
+      <p class="hint">
+       Click the image to jump to its description.
+      </p>
+     </section>
+     <section class="panel">
+      <h2>
+       Useful links
+      </h2>
+      <ul>
+       <li>
+        <a href="https://www.example.com/" rel="noopener noreferrer" target="_blank">
+         External website (new tab)
+        </a>
+       </li>
+       <li>
+        <a href="#details">
+         Internal page link
+        </a>
+       </li>
+       <li>
+        <a download="" href="campus.svg">
+         Download local illustration
+        </a>
+       </li>
+       <li>
+        <a href="mailto:lab@example.com">
+         Email link (sample)
+        </a>
+       </li>
+      </ul>
+     </section>
+    </div>
+    <section class="panel" id="details">
+     <h2>
+      Image details
+     </h2>
+     <p>
+      Local SVG image with alternate text, width and height attributes. The same image can be used as a clickable link.
+     </p>
+    </section>
+   </main>
+   <footer class="lab-footer">
+    R24MSCSL008 • Learn • Implement • Verify
+   </footer>
+  </div>
+ </body>
 </html>

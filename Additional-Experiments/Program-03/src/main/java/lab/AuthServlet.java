@@ -27,7 +27,7 @@ public class AuthServlet extends HttpServlet {
     }
     private String token() { byte[] b = new byte[32]; random.nextBytes(b); return Base64.getUrlEncoder().withoutPadding().encodeToString(b); }
     private void view(HttpServletRequest req, HttpServletResponse res, String page) throws ServletException, IOException { req.getRequestDispatcher("/WEB-INF/" + page + ".jsp").forward(req,res); }
-    private void headers(HttpServletResponse res) { res.setHeader("Cache-Control","no-store"); res.setHeader("X-Content-Type-Options","nosniff"); res.setHeader("Content-Security-Policy","default-src 'none'; form-action 'self'; frame-ancestors 'none'; base-uri 'none'"); }
+    private void headers(HttpServletResponse res) { res.setHeader("Cache-Control","no-store"); res.setHeader("X-Content-Type-Options","nosniff"); res.setHeader("Content-Security-Policy","default-src 'none'; style-src 'self'; form-action 'self'; frame-ancestors 'none'; base-uri 'none'"); }
     @Override protected void doGet(HttpServletRequest req,HttpServletResponse res) throws ServletException,IOException {
         headers(res); if (!req.isSecure()) { res.sendError(403,"HTTPS required"); return; }
         HttpSession s = req.getSession(); s.setMaxInactiveInterval(600);

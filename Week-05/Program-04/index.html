@@ -1,12 +1,57 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Linear Search</title>
-
-</head>
-<body>
-<h1>Linear search</h1><form id="form"><p><label>Comma-separated integers <input id="items" value="10,20,30,40" required></label></p><p><label>Search value <input id="target" type="number" step="1" required></label></p><button>Search</button></form><p id="result" role="status"></p><script src="script.js"></script>
-</body>
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Linear Search
+  </title>
+  <link href="lab.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <div class="lab-shell">
+   <div class="lab-banner">
+    <strong>
+     WEB TECHNOLOGIES LAB
+    </strong>
+    <span>
+     Week 05 / Program 04
+    </span>
+   </div>
+   <main class="lab-content">
+    <h1>
+     Linear search
+    </h1>
+    <p class="hint">
+     Enter sample data, run the program, and inspect the result below.
+    </p>
+    <form id="form">
+     <p>
+      <label>
+       Comma-separated integers
+       <input id="items" required="" value="10,20,30,40"/>
+      </label>
+     </p>
+     <p>
+      <label>
+       Search value
+       <input id="target" required="" step="1" type="number"/>
+      </label>
+     </p>
+     <button>
+      Search
+     </button>
+    </form>
+    <p id="result" role="status">
+    </p>
+    <div aria-live="polite" class="trace" id="trace">
+    </div>
+    <script src="script.js">
+    </script>
+   </main>
+   <footer class="lab-footer">
+    R24MSCSL008 • Learn • Implement • Verify
+   </footer>
+  </div>
+ </body>
 </html>

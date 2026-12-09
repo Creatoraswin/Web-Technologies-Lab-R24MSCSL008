@@ -1,11 +1,11 @@
-# Validation report
+# Enhanced edition validation
 
-[Main index](README.md)
-
-- All 38 program folders have a README and source files.
-- JavaScript files were syntax-checked with Node.js; prime, Armstrong and linear-search algorithms were tested with example cases.
-- Both DTD examples and both XSD examples were validated with lxml. All XML files were checked for well-formedness.
-- All three JavaBean examples were compiled; the introspection console example was executed successfully. The graphical examples were not opened in a desktop window.
-- Local Markdown and HTML asset/navigation links were checked for existence.
-- Maven/Tomcat 10.1 and MySQL are not available in the validation environment. Servlet/JSP WAR builds, live HTTP interactions, HTTPS authentication and database execution remain unverified; follow SETUP.md and each program's expected output to test locally.
-- Browser interactions, visual rendering and form behavior have not been manually tested. Expected outputs are teaching examples, not screenshots of actual runs.
+- 38 experiments and 38 primary output images present.
+- 584 local Markdown links resolve.
+- All JavaScript files passed `node --check`.
+- 17 browser-based primary experiment pages rendered with Chromium; local assets were embedded in the capture session because direct local navigation was blocked. Interactive checks included form submission, all three dialogs, prime, Armstrong, linear search and registration validation.
+- All 4 XML instances validated successfully against their DTD/XSD using lxml.
+- All 3 JavaBean experiments compiled; two components were painted off-screen (including a simulated mouse press) and introspection was executed.
+- 14 Servlet/JSP/MySQL output images are illustrative expected results, not captured server/database executions. Tomcat 10.1 and MySQL integration still require local execution.
+- Mobile layouts use responsive CSS, but a comprehensive device-by-device test was not performed.
+- The HTML-only bookstore is deliberately not CSS-styled. The first three weeks include a removable presentation stylesheet; the core HTML tags remain visible in source.
